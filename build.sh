@@ -1,7 +1,7 @@
 #!/bin/sh
 # Builds "build/Night Owl.app" and runs the self-check.
 set -e
-VERSION=0.2  # release tag is v$VERSION; the update check compares against
+VERSION=0.2  # publish as GitHub release v$VERSION; the update check reads that tag
 cd "$(dirname "$0")"
 APP="build/Night Owl.app"
 rm -rf "$APP"
